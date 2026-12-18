@@ -1,0 +1,15 @@
+keyed_tables	pk_tables	fk_tables	links_n
+36	36	36	48
+test_name	violations
+Stock conservation	0
+Continuity	0
+Dispatch	0
+Plant	0
+Negative balance	0
+Trip grain	0
+Alert mismatch	0
+Billing chain	0
+id	tank_id	day_on	gap_l
+-900001	1	2026-11-28	100
+residual_demo_rows
+0
